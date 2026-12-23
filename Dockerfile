@@ -14,7 +14,7 @@ ARG PNPM_VERSION=11.28.11
 # ---------------------------------------------------------------------------
 # build: SPA（dist/static）とサーバー（dist/index.js）をビルドする
 # ---------------------------------------------------------------------------
-FROM node:24.22.2-trixie-slim@sha256:0820eaa85e07d0490446dd01d14707e17e6108a36988cf374899cd057eb3812d AS build
+FROM node:26.15.1-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS build
 ARG PNPM_VERSION
 ARG APP
 RUN test -n "${APP}" || { echo 'APP is required: --build-arg APP=<apps の下のディレクトリ名>' >&2; exit 1; } \
